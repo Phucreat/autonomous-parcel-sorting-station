@@ -1,5 +1,5 @@
+[![Watch the Demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)]([https://youtu.be/VIDEO_ID](https://www.youtube.com/watch?v=YBnk20QLbsU))
 # Autonomous Parcel Sorting & Warehouse SCADA System
-
 **End-to-End Automated E-Commerce Fulfillment Station: 2K Computer Vision Inspection, ESP32 Conveyor Control, 6-DOF 3D-Printed Robot Arm, and Real-Time Full-Stack Web SCADA**
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
