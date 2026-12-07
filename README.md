@@ -1,4 +1,8 @@
-[![Watch the Demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)]([https://youtu.be/VIDEO_ID](https://www.youtube.com/watch?v=YBnk20QLbsU))
+## Demo Video
+
+[![Watch the Demo on YouTube](https://img.youtube.com/vi/YBnk20QLbsU/maxresdefault.jpg)](https://www.youtube.com/watch?v=YBnk20QLbsU)
+
+> Click the image above to watch the full hardware demonstration on YouTube.
 # Autonomous Parcel Sorting & Warehouse SCADA System
 **End-to-End Automated E-Commerce Fulfillment Station: 2K Computer Vision Inspection, ESP32 Conveyor Control, 6-DOF 3D-Printed Robot Arm, and Real-Time Full-Stack Web SCADA**
 
