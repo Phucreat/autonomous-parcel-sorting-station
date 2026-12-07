@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+  <defs>
+    <linearGradient id="shopaaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EE4D2D"/>
+      <stop offset="100%" stop-color="#FF6A3D"/>
+    </linearGradient>
+  </defs>
+  <!-- Original Shopaa Geometric Parcel-A Emblem -->
+  <g transform="translate(8, 6)">
+    <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#shopaaGrad)"/>
+    <!-- Stylized A / Parcel Roof + Chevron -->
+    <path d="M 13,36 L 24,12 L 35,36" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 17.5,27 L 30.5,27" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="24" cy="36" r="2.6" fill="#FFE082"/>
+  </g>
+  <!-- Brand Wordmark: Shopaa -->
+  <text x="64" y="42" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#EE4D2D" letter-spacing="-0.6">Shopaa</text>
+</svg>
